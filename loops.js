@@ -10,10 +10,15 @@ for (i=0; i<10; i++){
 
 //how to display tthe array elements using for loop
 
-let items = ["banana", "mango", "apple", "orange"];
-let val=0;
+let item = ["banana", "mango", "apple", 23];
+// let val=0;
 
-for (val of items){
+for (let val of item){
     console.log(val);
 
+}
+
+let items = ["banana", "mango", "apple", "orange"];
+for (let i=0; i<items.length; i++){
+    console.log(items[i]);
 }

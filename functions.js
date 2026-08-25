@@ -1,10 +1,10 @@
 
 //normal function syntax
-greet();
-function greet(){
+greett();
+function greett(){
     console.log("hina awais");
 }
-greet();
+greett();
 
 // //function expression
 
@@ -36,9 +36,9 @@ console.log(greet("hina "));
 console.log(greet());
 
 
-const sruaree=(nmbr)=>{
-    return nmbr**3;
+const sruaree=(nmbr1,nmbr2)=>{
+    return nmbr1+nmbr2;
 }
 
-console.log(sruaree(2));
+console.log(sruaree(2,2));
 
